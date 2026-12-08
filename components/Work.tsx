@@ -1,0 +1,68 @@
+"use client";
+
+import Image from "next/image";
+import { useState } from "react";
+import { work, workFilters, type WorkTag } from "@/lib/site";
+
+export default function Work() {
+  const [filter, setFilter] = useState<WorkTag>("All");
+  const shown = filter === "All" ? work : work.filter((w) => w.tag === filter);
+
+  return (
+    <section id="work" className="py-20 md:py-24">
+      <div className="container-site flex flex-col gap-8">
+        <div className="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <p className="eyebrow mb-2">Selected work</p>
+            <h2 className="h2">Seen on the roads of Himachal and beyond</h2>
+          </div>
+          <a href="#work" className="font-semibold text-accent-text">See all work →</a>
+        </div>
+
+        <div className="flex flex-wrap gap-2.5" role="group" aria-label="Filter projects">
+          {workFilters.map((f) => {
+            const active = f === filter;
+            return (
+              <button
+                key={f}
+                type="button"
+                aria-pressed={active}
+                onClick={() => setFilter(f)}
+                className={`min-h-11 rounded-full px-4.5 text-[14px] font-medium transition-colors ${
+                  active ? "bg-accent text-on-accent" : "border border-line text-soft hover:border-accent-text"
+                }`}
+              >
+                {f}
+              </button>
+            );
+          })}
+        </div>
+
+        {shown.length === 0 ? (
+          <p className="rounded-2xl border border-dashed border-line p-10 text-center text-muted">
+            Projects for this category are coming soon.
+          </p>
+        ) : (
+          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {shown.map((w) => (
+              <article key={w.name} className="flex flex-col gap-3">
+                <div className="relative h-[260px] overflow-hidden rounded-[14px] border border-line">
+                  <Image src={w.img} alt={w.name} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+                </div>
+                <div className="flex justify-between gap-3">
+                  <div>
+                    <h3 className="font-semibold">{w.name}</h3>
+                    <p className="text-[14px] text-muted">{w.meta}</p>
+                  </div>
+                  <span className="self-start whitespace-nowrap rounded-full border border-accent-line px-2.5 py-1 text-[12px] text-accent-text">
+                    {w.tag}
+                  </span>
+                </div>
+              </article>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+  );
+}
