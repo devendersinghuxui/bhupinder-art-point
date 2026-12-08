@@ -3,7 +3,7 @@ import Image from "next/image";
 import PageHero from "@/components/PageHero";
 import Process from "@/components/Process";
 import CtaBand from "@/components/CtaBand";
-import { business, images, reasons, govtClients } from "@/lib/site";
+import { business, reasons, govtClients } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About us",
@@ -30,24 +30,26 @@ export default function AboutPage() {
 
       <section className="py-20 md:py-24">
         <div className="container-site grid items-center gap-12 lg:grid-cols-2">
-          <div className="relative h-[320px] overflow-hidden rounded-[20px] border border-line md:h-[440px]">
-            <Image src={images.workshop} alt="Large-format printing machine in the workshop" fill sizes="(min-width: 1024px) 568px, 100vw" className="object-cover" />
+          <div className="mx-auto w-full max-w-[440px]">
+            <div className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-line">
+              <Image src="/images/bhupender-panth.jpg" alt={`${business.owner}, founder of ${business.name}`} fill sizes="(min-width: 1024px) 440px, 100vw" className="object-cover" />
+            </div>
           </div>
           <div className="flex flex-col gap-5">
             <p className="eyebrow">Our story</p>
             <h2 className="h2">Built on one rule: the board must be read</h2>
-            {/* DUMMY story: replace with the owner's own words */}
+            {/* Story to be refined in the owner's own words */}
             <p className="text-soft">
-              [Owner name] started painting and making sign boards in Solan {business.ownerYears} years ago. Over time the
-              work grew from shop boards to hoardings, govt campaigns and event setups, and in the last{" "}
-              {business.agencyYears} years {business.name} has grown into a full agency.
+              {business.owner} has worked in signage and advertising for {business.ownerYears} years. For the last{" "}
+              {business.agencyYears} years he has run {business.name} from Solan, making name plates, honour boards, shop
+              boards, LED signs and campaign hoardings for govt departments, institutions and local businesses.
             </p>
             <p className="text-soft">
               Today we handle everything under one roof: site visit, design, in-house printing and installation by our own
               team. That is why clients in Solan and across India trust us with work that has a deadline.
             </p>
             <div className="mt-2 rounded-2xl border border-line bg-surface p-5">
-              <p className="font-display text-[18px] font-semibold">[Owner name]</p>
+              <p className="font-display text-[18px] font-semibold">{business.owner}</p>
               <p className="text-[14px] text-muted">Founder · {business.ownerYears} years in signage and advertising</p>
             </div>
           </div>

@@ -3,6 +3,7 @@
 
 export const business = {
   name: "Bhupinder Art Point",
+  owner: "Bhupender Panth",
   phoneDisplay: "+91 98057 33469",
   phoneTel: "+919805733469",
   phone2Display: "+91 82192 06594",
