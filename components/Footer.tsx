@@ -1,12 +1,6 @@
-import { business } from "@/lib/site";
+import Link from "next/link";
+import { business, nav } from "@/lib/site";
 
-const links = [
-  { href: "#services", label: "Services" },
-  { href: "#work", label: "Work" },
-  { href: "#govt", label: "Govt & Tenders" },
-  { href: "#events", label: "Events & Sports" },
-  { href: "#contact", label: "Contact" },
-];
 
 // Add the real social profile URLs here
 const social = [
@@ -25,7 +19,7 @@ export default function Footer() {
             <p className="text-[14px] text-muted">{business.address} · Open {business.hours}</p>
           </div>
           <nav aria-label="Footer" className="flex flex-wrap gap-6 text-[14px]">
-            {links.map((l) => <a key={l.href} href={l.href} className="text-soft hover:text-ink">{l.label}</a>)}
+            {nav.map((l) => <Link key={l.href} href={l.href} className="text-soft hover:text-ink">{l.label}</Link>)}
           </nav>
           <div className="flex gap-4.5 text-[14px]">
             {social.map((s) => <a key={s.label} href={s.href} className="text-soft hover:text-ink">{s.label}</a>)}

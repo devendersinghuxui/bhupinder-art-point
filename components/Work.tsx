@@ -1,23 +1,25 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { work, workFilters, type WorkTag } from "@/lib/site";
 
-export default function Work() {
+export default function Work({ limit, showHeader = true }: { limit?: number; showHeader?: boolean }) {
   const [filter, setFilter] = useState<WorkTag>("All");
-  const shown = filter === "All" ? work : work.filter((w) => w.tag === filter);
+  const filtered = filter === "All" ? work : work.filter((w) => w.tag === filter);
+  const shown = limit ? filtered.slice(0, limit) : filtered;
 
   return (
     <section id="work" className="py-20 md:py-24">
       <div className="container-site flex flex-col gap-8">
-        <div className="flex flex-wrap items-end justify-between gap-6">
+        {showHeader && <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="eyebrow mb-2">Selected work</p>
             <h2 className="h2">Seen on the roads of Himachal and beyond</h2>
           </div>
-          <a href="#work" className="font-semibold text-accent-text">See all work →</a>
-        </div>
+          <Link href="/work" className="font-semibold text-accent-text">See all work →</Link>
+        </div>}
 
         <div className="flex flex-wrap gap-2.5" role="group" aria-label="Filter projects">
           {workFilters.map((f) => {

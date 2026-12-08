@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { images, waLink } from "@/lib/site";
 
 export default function Events() {
@@ -15,6 +16,7 @@ export default function Events() {
             Stage backdrops, entry arches, boundary boards, sponsor walls, flags and standees for tournaments, melas, school
             sports days and functions. We set it all up on site.
           </p>
+          <Link href="/events-sports" className="font-semibold text-accent-text">See event kits and work →</Link>
           <div className="flex flex-wrap items-center justify-between gap-4 rounded-[14px] border border-accent-line bg-accent-tint p-5">
             <div>
               <p className="text-[18px] font-semibold">Event in 3 days?</p>

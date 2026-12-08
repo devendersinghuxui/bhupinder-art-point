@@ -10,6 +10,18 @@ npm run dev      # http://localhost:3000
 npm run build    # production build
 ```
 
+## Pages
+
+| Route | Page |
+| --- | --- |
+| `/` | Homepage |
+| `/services` and `/services/[slug]` | All services, plus one page per service (6) |
+| `/work` | All projects with filters |
+| `/govt-tenders` | Registrations, past govt work, tender quotation form |
+| `/events-sports` | Event items, kits, event work |
+| `/about` | Story, facts, process |
+| `/contact` | Quote form and map |
+
 ## Where to edit
 
 | What | File |
@@ -26,6 +38,9 @@ npm run build    # production build
 - **Company profile PDF:** add `public/company-profile.pdf`.
 - **Social links:** add real URLs in `components/Footer.tsx`.
 - **Google reviews link:** replace in `components/Reviews.tsx`.
+- **About page story and owner name:** `app/about/page.tsx` (marked DUMMY).
+- **Service turnaround times** and **past govt work rows:** `lib/site.ts`.
+- **Domain:** change `bhupinderartpoint.in` in `app/layout.tsx` and `app/sitemap.ts`.
 
 ## Notes
 

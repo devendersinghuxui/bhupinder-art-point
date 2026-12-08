@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { business, govtClients, waLink } from "@/lib/site";
 
 export default function Govt() {
@@ -18,7 +19,7 @@ export default function Govt() {
                 Request a tender quotation
               </a>
               {/* Put the PDF at /public/company-profile.pdf */}
-              <a href="/company-profile.pdf" className="btn-ghost">Download company profile</a>
+              <Link href="/govt-tenders" className="btn-ghost">Registrations &amp; past work</Link>
             </div>
           </div>
 

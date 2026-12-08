@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import { business, images, waLink } from "@/lib/site";
 import { WhatsAppIcon } from "./Icons";
 
@@ -21,7 +22,7 @@ export default function Hero() {
             डिज़ाइन, प्रिंटिंग और इंस्टॉलेशन — सब एक ही जगह।
           </p>
           <div className="mt-2 flex flex-wrap gap-3.5">
-            <a href="#contact" className="btn-primary">Get a Free Quote</a>
+            <Link href="/contact" className="btn-primary">Get a Free Quote</Link>
             <a href={waLink("Hi, I need a quote for signage / printing.")} className="btn-ghost" target="_blank" rel="noopener">
               <WhatsAppIcon className="text-accent-text" /> WhatsApp Us
             </a>

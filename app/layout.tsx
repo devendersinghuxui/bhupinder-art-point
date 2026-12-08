@@ -1,9 +1,16 @@
 import type { Metadata } from "next";
 import { ThemeProvider } from "next-themes";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import WhatsAppFab from "@/components/WhatsAppFab";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Bhupinder Art Point | Hoardings, Sign Boards & Branding in Solan",
+  metadataBase: new URL("https://bhupinderartpoint.in"), // DUMMY domain
+  title: {
+    default: "Bhupinder Art Point | Hoardings, Sign Boards & Branding in Solan",
+    template: "%s | Bhupinder Art Point",
+  },
   description:
     "Design, printing and installation of hoardings, sign boards, glow boards, flex, vehicle and event branding. Based in Solan, Himachal Pradesh, working across India for 10+ years.",
   openGraph: {
@@ -27,7 +34,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <ThemeProvider attribute="class" defaultTheme="dark" enableSystem={false}>
-          {children}
+          <Header />
+          <main id="top">{children}</main>
+          <Footer />
+          <WhatsAppFab />
         </ThemeProvider>
       </body>
     </html>
