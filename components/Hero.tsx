@@ -37,7 +37,7 @@ export default function Hero() {
         <div className="relative h-[320px] overflow-hidden rounded-[20px] border border-line md:h-[520px]">
           <Image
             src={images.hero}
-            alt="Lit advertising board at night"
+            alt="College of Horticulture entrance sign at Dr. Y.S. Parmar University, made by Bhupinder Art Point"
             fill
             priority
             sizes="(min-width: 1024px) 568px, 100vw"

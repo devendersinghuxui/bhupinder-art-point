@@ -17,6 +17,7 @@ export default function Footer() {
           <div className="max-w-[360px]">
             <p className="mb-2 font-display text-[19px] font-bold">{business.name}</p>
             <p className="text-[14px] text-muted">{business.address} · Open {business.hours}</p>
+            <p className="mt-1 text-[14px] text-muted">{business.phoneDisplay} · {business.phone2Display}</p>
           </div>
           <nav aria-label="Footer" className="flex flex-wrap gap-6 text-[14px]">
             {nav.map((l) => <Link key={l.href} href={l.href} className="text-soft hover:text-ink">{l.label}</Link>)}

@@ -5,8 +5,10 @@ export const business = {
   name: "Bhupinder Art Point",
   phoneDisplay: "+91 98057 33469",
   phoneTel: "+919805733469",
+  phone2Display: "+91 82192 06594",
+  phone2Tel: "+918219206594",
   whatsapp: "919805733469",
-  address: "Oberoi Complex, opp. Shoolini Temple, Shilly Road, Solan, HP 173212",
+  address: "Shop No. 3, Oberoi Complex, opp. Shoolini Temple, Shilly Road, Solan, HP 173212",
   addressShort: "Shilly Road, Solan, HP",
   mapsUrl: "https://maps.google.com/?q=Bhupinder+Art+Point+Solan",
   hours: "9 AM – 9 PM",
@@ -29,7 +31,7 @@ const u = (id: string) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1400&q=70`;
 
 export const images = {
-  hero: u("1635873432087-50eba4c4392d"),
+  hero: "/images/work/college-of-horticulture-sign.jpg",
   events: u("1489944440615-453fc2b6a9a9"),
   workshop: u("1503694978374-8a2fa686963a"),
   install: u("1693031630146-568e2f72db0e"),
@@ -82,7 +84,7 @@ export const services: Service[] = [
     slug: "shop-sign-boards",
     name: "Shop sign boards",
     line: "ACP, letter boards and name plates for shops and clinics.",
-    img: u("1472851294608-062f824d29cc"),
+    img: "/images/work/angrish-pharma-shop-board.jpg",
     intro: "The board above your door is your first salesperson. We make shop boards that look sharp by day and stay readable for years.",
     options: [
       { name: "ACP board with vinyl", use: "Clean, long-lasting shop fronts" },
@@ -98,13 +100,14 @@ export const services: Service[] = [
     slug: "glow-led-boards",
     name: "Glow & LED boards",
     line: "3D glow letters, LED signs and neon that work at night.",
-    img: u("1617575521317-d2974f3b56d2"),
+    img: "/images/work/chemist-led-box.jpg",
     intro: "Lit signs keep your business visible after dark. We build 3D glow letters, LED boards and neon-style signs with safe wiring.",
     options: [
       { name: "3D acrylic glow letters", use: "Shop fronts and showrooms" },
       { name: "LED backlit box", use: "Bright, even light on one panel" },
       { name: "Neon-style LED flex", use: "Cafés, salons, indoor walls" },
       { name: "Scrolling LED display", use: "Changing messages and offers" },
+      { name: "LED sign box", use: "Bilingual chemist and clinic signs" },
     ],
     forWho: ["Shops open in the evening", "Restaurants and cafés", "Hotels and resorts", "Showrooms"],
     turnaround: "[X] days after design approval",
@@ -158,21 +161,87 @@ export const services: Service[] = [
     turnaround: "As fast as [X] days for urgent events",
     faqs: [{ q: "Do you set up at the venue?", a: "Yes. Our team installs on site and can take everything down after the event." }, ...commonFaqs],
   },
+  {
+    slug: "name-plates-honour-boards",
+    name: "Name plates & honour boards",
+    line: "Officer name plates, honour rolls and office boards.",
+    img: "/images/work/iti-rajgarh-honour-roll.jpg",
+    intro: "Name plates for officers and homes, and honour boards that list a department's heads for decades. Neat lettering in English and Hindi, made to be updated.",
+    options: [
+      { name: "Acrylic name plates", use: "Officer desks, cabins, doors" },
+      { name: "Brass-finish name boards", use: "Residences and office gates" },
+      { name: "Honour boards / roll of principals", use: "Schools, colleges, govt offices" },
+      { name: "Name updates on old boards", use: "Adding a new name to an existing board" },
+    ],
+    forWho: ["Govt officers and departments", "Schools, colleges and ITIs", "Universities", "Homes and offices"],
+    turnaround: "[X] days",
+    faqs: [{ q: "Can you add a new name to our existing honour board?", a: "Yes. We match the lettering and add the new name on site or at our shop." }, ...commonFaqs],
+  },
+  {
+    slug: "led-clip-boards",
+    name: "LED clip boards",
+    line: "Slim LED frames with clip-on edges. Change the poster in seconds.",
+    img: u("1556711905-4bd1b6603275"),
+    intro: "LED clip boards are slim, evenly lit frames whose edges snap open, so you can swap the printed poster without tools. Good for menus, offers and notices that change often.",
+    options: [
+      { name: "Single-sided LED clip frame", use: "Walls and counters" },
+      { name: "Double-sided hanging frame", use: "Shop entrances, visible both ways" },
+      { name: "A4 / A3 desk frames", use: "Reception desks and counters" },
+      { name: "Custom sizes", use: "Any size for menus and notices" },
+    ],
+    forWho: ["Restaurants and cafés", "Chemists and clinics", "Showrooms", "Offices and receptions"],
+    turnaround: "[X] days",
+    faqs: [{ q: "Do you print the posters too?", a: "Yes. We print the first poster with the frame and can print new ones whenever you change your offer." }, ...commonFaqs],
+  },
+  {
+    slug: "trophies-mementos",
+    name: "Trophies & mementos",
+    line: "Trophies, mementos and award plaques with your text.",
+    img: u("1578269174936-2709b6aeb913"),
+    intro: "Trophies and mementos for sports days, functions and felicitations, with engraved or printed text and logos.",
+    options: [
+      { name: "Trophies", use: "Tournaments and sports days" },
+      { name: "Wooden / acrylic mementos", use: "Felicitations and guests" },
+      { name: "Award plaques", use: "Staff and service awards" },
+      { name: "Medals", use: "Participants and winners" },
+    ],
+    forWho: ["Schools and colleges", "Tournament organisers", "Govt functions", "Companies"],
+    turnaround: "[X] days",
+    faqs: [{ q: "Can you add our logo and names?", a: "Yes. Send the list of names and the logo, and we'll show you a proof first." }, ...commonFaqs],
+  },
+  {
+    slug: "printing-stationery",
+    name: "Printing & stationery",
+    line: "Visiting cards, bill books, pamphlets, leaflets and clip boards.",
+    img: u("1718670013921-2f144aba173a"),
+    intro: "Everyday business printing, designed and printed in one place: from visiting cards and bill books to pamphlets for your next offer.",
+    options: [
+      { name: "Visiting cards", use: "Single or double side, many finishes" },
+      { name: "Bill books", use: "Numbered, with carbon copies" },
+      { name: "Pamphlets and leaflets", use: "Offers, events, awareness" },
+      { name: "Printed clip boards", use: "Offices, schools, field staff" },
+    ],
+    forWho: ["Shops and small businesses", "Clinics and offices", "Schools", "Event organisers"],
+    turnaround: "[X] days",
+    faqs: [{ q: "Can you design it for us?", a: "Yes. Tell us what you need and we'll design it before printing." }, ...commonFaqs],
+  },
 ];
 
 export const getService = (slug: string) => services.find((s) => s.slug === slug);
 
-export const workFilters = ["All", "Hoardings", "Shop boards", "Glow / LED", "Vehicles", "Govt", "Events & Sports"] as const;
+export const workFilters = ["All", "Govt", "Name plates & honour boards", "Shop boards", "Glow / LED"] as const;
 export type WorkTag = (typeof workFilters)[number];
 
-// DUMMY project names and details
+// Real work by the client (photos in /public/images/work)
 export const work: { name: string; meta: string; tag: Exclude<WorkTag, "All">; img: string }[] = [
-  { name: "Highway hoarding", meta: "Solan · 20 × 10 ft · Star flex", tag: "Hoardings", img: u("1533069027836-fa937181a8ce") },
-  { name: "Café glow sign", meta: "Solan · 3D glow letters", tag: "Glow / LED", img: u("1543332164-6e82f355badc") },
-  { name: "Campus signage", meta: "Nauni · Directional boards", tag: "Govt", img: u("1663946179345-41483ed01b41") },
-  { name: "Shop front board", meta: "Solan · Wooden letter board", tag: "Shop boards", img: u("1576501161309-37635f837061") },
-  { name: "Tournament boundary boards", meta: "Himachal · 40 boards", tag: "Events & Sports", img: u("1629217855633-79a6925d6c47") },
-  { name: "Delivery van wrap", meta: "Solan · Full wrap", tag: "Vehicles", img: u("1780576169144-92b9f786494f") },
+  { name: "College of Horticulture entrance sign", meta: "Dr. Y.S. Parmar University, Nauni", tag: "Govt", img: "/images/work/college-of-horticulture-sign.jpg" },
+  { name: "Angrish Pharma shop board", meta: "Flex board with contact strip", tag: "Shop boards", img: "/images/work/angrish-pharma-shop-board.jpg" },
+  { name: "Chemist LED sign box", meta: "Bilingual LED light box", tag: "Glow / LED", img: "/images/work/chemist-led-box.jpg" },
+  { name: "Roll of Principal honour board", meta: "Govt. ITI Rajgarh, Sirmour", tag: "Name plates & honour boards", img: "/images/work/iti-rajgarh-honour-roll.jpg" },
+  { name: "Department honour board", meta: "Floriculture & Landscape Architecture, Dr. Y.S. Parmar University", tag: "Name plates & honour boards", img: "/images/work/yspu-floriculture-honour-board.jpg" },
+  { name: "Resource centre information board", meta: "DIET Solan · Samagra Shiksha", tag: "Govt", img: "/images/work/diet-solan-info-board.jpg" },
+  { name: "Jiladhish Niwas name board", meta: "Brass-finish name board in Hindi", tag: "Govt", img: "/images/work/jiladhish-niwas-name-board.jpg" },
+  { name: "Officer name plate", meta: "Black acrylic with gold lettering", tag: "Name plates & honour boards", img: "/images/work/officer-name-plate.jpg" },
 ];
 
 export const steps = [
@@ -202,7 +271,7 @@ export const reviews = [
   { who: "School / institute", text: "Real Google review text goes here." },
 ];
 
-export const serviceOptions = ["Hoarding", "Shop sign board", "Glow / LED board", "Flex & vinyl", "Vehicle branding", "Event setup", "Govt / tender work"];
+export const serviceOptions = ["Hoarding", "Shop sign board", "Glow / LED board", "LED clip board", "Name plate / honour board", "Flex & vinyl", "Vehicle branding", "Event setup", "Trophies & mementos", "Printing & stationery", "Govt / tender work"];
 export const sourceOptions = ["Friend / referral", "Google", "Saw your work", "Event", "Other"];
 
 // DUMMY: more past govt work rows; confirm details with the owner

@@ -15,7 +15,7 @@ export default function WorkPage() {
         eyebrow="Our work"
         title="Work you've probably already seen on the road"
         hindi="हमारा काम — सड़कों पर, दुकानों पर, इवेंट्स में"
-        intro="A selection of hoardings, shop boards, glow signs, vehicle wraps, govt and event work. Filter by type to find something close to what you need."
+        intro="Real work by our team: govt signage, honour boards, name plates, shop boards and LED signs across Himachal. Filter by type to find something close to what you need."
         crumbs={[{ href: "/work", label: "Work" }]}
       />
       <Work showHeader={false} />

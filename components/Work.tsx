@@ -51,14 +51,10 @@ export default function Work({ limit, showHeader = true }: { limit?: number; sho
                 <div className="relative h-[260px] overflow-hidden rounded-[14px] border border-line">
                   <Image src={w.img} alt={w.name} fill sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw" className="object-cover" />
                 </div>
-                <div className="flex justify-between gap-3">
-                  <div>
-                    <h3 className="font-semibold">{w.name}</h3>
-                    <p className="text-[14px] text-muted">{w.meta}</p>
-                  </div>
-                  <span className="self-start whitespace-nowrap rounded-full border border-accent-line px-2.5 py-1 text-[12px] text-accent-text">
-                    {w.tag}
-                  </span>
+                <div className="flex flex-col items-start gap-1.5">
+                  <span className="rounded-full border border-accent-line px-2.5 py-0.5 text-[12px] text-accent-text">{w.tag}</span>
+                  <h3 className="font-semibold">{w.name}</h3>
+                  <p className="text-[14px] text-muted">{w.meta}</p>
                 </div>
               </article>
             ))}

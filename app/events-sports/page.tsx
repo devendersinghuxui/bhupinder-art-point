@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 };
 
 export default function EventsPage() {
-  const eventWork = work.filter((w) => w.tag === "Events & Sports");
+  const eventWork = work.filter((w) => (w.tag as string) === "Events & Sports") // none yet; add event photos to lib/site.ts;
 
   return (
     <>

@@ -25,13 +25,14 @@ const tagFor: Record<string, string> = {
   "glow-led-boards": "Glow / LED",
   "vehicle-branding": "Vehicles",
   "events-sports-branding": "Events & Sports",
+  "name-plates-honour-boards": "Name plates & honour boards",
 };
 
 export default async function ServicePage({ params }: Params) {
   const s = getService((await params).slug);
   if (!s) notFound();
 
-  const related = work.filter((w) => w.tag === tagFor[s.slug]);
+  const related = work.filter((w) => w.tag === tagFor[s.slug] || (s.slug === "shop-sign-boards" && w.tag === "Shop boards"));
   const others = services.filter((o) => o.slug !== s.slug).slice(0, 3);
 
   return (

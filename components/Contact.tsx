@@ -38,7 +38,7 @@ export default function Contact() {
           <h2 className="h2">Tell us what you need. We&apos;ll call you within 2 hours.</h2>
           <p lang="hi" className="font-hindi text-muted">2 मिनट में कोटेशन पाएं</p>
           <div className="mt-3 flex flex-col gap-3.5 text-soft">
-            <p><b className="text-ink">Call / WhatsApp:</b> <a href={`tel:${business.phoneTel}`} className="text-accent-text">{business.phoneDisplay}</a></p>
+            <p><b className="text-ink">Call / WhatsApp:</b> <a href={`tel:${business.phoneTel}`} className="text-accent-text">{business.phoneDisplay}</a> · <a href={`tel:${business.phone2Tel}`} className="text-accent-text">{business.phone2Display}</a></p>
             <p><b className="text-ink">Visit:</b> <a href={business.mapsUrl} target="_blank" rel="noopener" className="hover:text-ink">{business.address}</a></p>
             <p><b className="text-ink">Open:</b> {business.hours}</p>
           </div>
