@@ -52,7 +52,7 @@ export default async function ServicePage({ params }: Params) {
       </PageHero>
 
       <section className="py-20 md:py-24">
-        <div className="container-site grid gap-12 lg:grid-cols-[1.1fr_1fr]">
+        <div data-reveal className="container-site grid gap-12 lg:grid-cols-[1.1fr_1fr]">
           <div className="relative h-[300px] overflow-hidden rounded-[20px] border border-line md:h-[420px]">
             <Image src={s.img} alt={s.name} fill priority sizes="(min-width: 1024px) 620px, 100vw" className="object-cover" />
           </div>
@@ -86,7 +86,7 @@ export default async function ServicePage({ params }: Params) {
       </section>
 
       <section className="bg-surface-2 py-16 md:py-20">
-        <div className="container-site">
+        <div data-reveal className="container-site">
           <h2 className="font-display text-[24px] font-semibold">How it works</h2>
           <ol className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-5">
             {steps.map((st, i) => (
@@ -102,10 +102,10 @@ export default async function ServicePage({ params }: Params) {
 
       {related.length > 0 && (
         <section className="pt-20 md:pt-24">
-          <div className="container-site">
+          <div data-reveal className="container-site">
             <div className="flex flex-wrap items-end justify-between gap-4">
               <h2 className="h2">Our {s.name.toLowerCase()} work</h2>
-              <Link href="/work" className="font-semibold text-accent-text">See all work →</Link>
+              <Link href="/work" className="font-semibold text-accent-text">See all work <span className="arrow">→</span></Link>
             </div>
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((w) => (
@@ -125,7 +125,7 @@ export default async function ServicePage({ params }: Params) {
       )}
 
       <section className="py-20 md:py-24">
-        <div className="container-site grid gap-10 lg:grid-cols-[1fr_1.4fr]">
+        <div data-reveal className="container-site grid gap-10 lg:grid-cols-[1fr_1.4fr]">
           <h2 className="h2">Common questions</h2>
           <div className="flex flex-col gap-3">
             {s.faqs.map((f) => (
@@ -144,7 +144,7 @@ export default async function ServicePage({ params }: Params) {
       </section>
 
       <section className="pb-4">
-        <div className="container-site">
+        <div data-reveal className="container-site">
           <p className="mb-4 text-[14px] text-muted">Other services</p>
           <div className="grid gap-4 sm:grid-cols-3">
             {others.map((o) => (

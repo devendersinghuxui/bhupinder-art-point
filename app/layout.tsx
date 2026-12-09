@@ -3,6 +3,7 @@ import { ThemeProvider } from "next-themes";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import WhatsAppFab from "@/components/WhatsAppFab";
+import ScrollReveal from "@/components/ScrollReveal";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main id="top">{children}</main>
           <Footer />
           <WhatsAppFab />
+          <ScrollReveal />
         </ThemeProvider>
       </body>
     </html>

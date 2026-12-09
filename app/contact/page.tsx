@@ -19,7 +19,7 @@ export default function ContactPage() {
       />
       <Contact />
       <section className="pb-20 md:pb-24">
-        <div className="container-site">
+        <div data-reveal className="container-site">
           <div className="overflow-hidden rounded-[20px] border border-line">
             <iframe
               title="Bhupinder Art Point on Google Maps"

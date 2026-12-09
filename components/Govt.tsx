@@ -5,7 +5,7 @@ export default function Govt() {
   return (
     <section id="govt" className="pb-20 md:pb-24">
       <div className="container-site">
-        <div className="grid gap-12 rounded-3xl border border-line bg-surface p-7 md:p-14 lg:grid-cols-2">
+        <div data-reveal className="grid gap-12 rounded-3xl border border-line bg-surface p-7 md:p-14 lg:grid-cols-2">
           <div className="flex flex-col gap-4.5">
             <p className="eyebrow">Govt &amp; Tenders</p>
             <h2 className="h2">A reliable partner for government advertising work</h2>

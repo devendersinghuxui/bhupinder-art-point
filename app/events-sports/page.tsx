@@ -34,7 +34,7 @@ export default function EventsPage() {
       </PageHero>
 
       <section className="py-20 md:py-24">
-        <div className="container-site grid items-center gap-12 lg:grid-cols-2">
+        <div data-reveal className="container-site grid items-center gap-12 lg:grid-cols-2">
           <div className="relative h-[320px] overflow-hidden rounded-[20px] border border-line md:h-[420px]">
             <Image src={images.events} alt="Stadium ready for a match" fill sizes="(min-width: 1024px) 568px, 100vw" className="object-cover" />
           </div>
@@ -61,7 +61,7 @@ export default function EventsPage() {
       </section>
 
       <section className="bg-surface-2 py-20 md:py-24">
-        <div className="container-site flex flex-col gap-10">
+        <div data-reveal className="container-site flex flex-col gap-10">
           <div>
             <p className="eyebrow mb-2">Event kits</p>
             <h2 className="h2">Pick a kit, we adjust it to your event</h2>
@@ -87,7 +87,7 @@ export default function EventsPage() {
 
       {eventWork.length > 0 && (
         <section className="pt-20 md:pt-24">
-          <div className="container-site">
+          <div data-reveal className="container-site">
             <h2 className="h2">Recent event work</h2>
             <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {eventWork.map((w) => (

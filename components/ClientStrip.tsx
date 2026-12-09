@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function ClientStrip() {
   return (
     <section aria-label="Clients" className="border-y border-line py-7">
-      <div className="container-site flex flex-wrap items-center gap-x-10 gap-y-4">
+      <div data-reveal className="container-site flex flex-wrap items-center gap-x-10 gap-y-4">
         <span className="text-[14px] text-muted">Trusted by</span>
         {/* White logo: inverted to black in light mode */}
         <Image

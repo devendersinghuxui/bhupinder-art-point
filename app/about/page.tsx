@@ -29,7 +29,7 @@ export default function AboutPage() {
       />
 
       <section className="py-20 md:py-24">
-        <div className="container-site grid items-center gap-12 lg:grid-cols-2">
+        <div data-reveal className="container-site grid items-center gap-12 lg:grid-cols-2">
           <div className="mx-auto w-full max-w-[440px]">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[20px] border border-line">
               <Image src="/images/bhupender-panth.jpg" alt={`${business.owner}, founder of ${business.name}`} fill sizes="(min-width: 1024px) 440px, 100vw" className="object-cover" />
@@ -57,7 +57,7 @@ export default function AboutPage() {
       </section>
 
       <section aria-label="Facts" className="pb-20 md:pb-24">
-        <div className="container-site grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <div data-reveal className="container-site grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {facts.map((f, i) => (
             <div key={f.l} className={`border-t-2 pt-5 ${i === 0 ? "border-accent" : "border-line"}`}>
               <p className="font-display text-[44px] font-bold leading-tight">{f.v}</p>
@@ -68,7 +68,7 @@ export default function AboutPage() {
       </section>
 
       <section className="pb-20 md:pb-24">
-        <div className="container-site flex flex-col gap-10">
+        <div data-reveal className="container-site flex flex-col gap-10">
           <div>
             <p className="eyebrow mb-2">Why clients choose us</p>
             <h2 className="h2">One team from measurement to installation</h2>
@@ -87,7 +87,7 @@ export default function AboutPage() {
       <Process />
 
       <section className="py-20 md:py-24">
-        <div className="container-site grid gap-10 lg:grid-cols-2">
+        <div data-reveal className="container-site grid gap-10 lg:grid-cols-2">
           <div>
             <p className="eyebrow mb-2">Registered and trusted</p>
             <h2 className="h2">Ready for govt and institutional work</h2>

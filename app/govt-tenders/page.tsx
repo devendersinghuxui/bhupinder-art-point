@@ -26,7 +26,7 @@ export default function GovtPage() {
       </PageHero>
 
       <section className="py-20 md:py-24">
-        <div className="container-site flex flex-col gap-8">
+        <div data-reveal className="container-site flex flex-col gap-8">
           <h2 className="h2">Registrations</h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             <div className="rounded-2xl border border-line bg-surface p-6">
@@ -47,7 +47,7 @@ export default function GovtPage() {
       </section>
 
       <section className="pb-20 md:pb-24">
-        <div className="container-site flex flex-col gap-8">
+        <div data-reveal className="container-site flex flex-col gap-8">
           <h2 className="h2">Past govt work</h2>
           <div className="overflow-x-auto rounded-2xl border border-line">
             <table className="w-full min-w-[640px] text-left text-[15px]">
@@ -75,7 +75,7 @@ export default function GovtPage() {
       </section>
 
       <section className="bg-surface-2 py-20 md:py-24">
-        <div className="container-site grid gap-10 lg:grid-cols-2">
+        <div data-reveal className="container-site grid gap-10 lg:grid-cols-2">
           <div>
             <p className="eyebrow mb-2">What we handle</p>
             <h2 className="h2">From one notice board to a district-wide campaign</h2>
@@ -89,7 +89,7 @@ export default function GovtPage() {
       </section>
 
       <section id="quotation" className="py-20 md:py-24">
-        <div className="container-site grid gap-12 lg:grid-cols-2">
+        <div data-reveal className="container-site grid gap-12 lg:grid-cols-2">
           <div className="flex flex-col gap-4">
             <p className="eyebrow">Quotation</p>
             <h2 className="h2">Send us the tender details</h2>

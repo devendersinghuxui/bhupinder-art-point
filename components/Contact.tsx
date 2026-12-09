@@ -33,7 +33,7 @@ export default function Contact() {
   return (
     <section id="contact" className="py-20 md:py-24">
       <div className="container-site grid gap-14 lg:grid-cols-2">
-        <div className="flex flex-col gap-5">
+        <div data-reveal className="flex flex-col gap-5">
           <p className="eyebrow">Get a quote</p>
           <h2 className="h2">Tell us what you need. We&apos;ll call you within 2 hours.</h2>
           <p lang="hi" className="font-hindi text-muted">2 मिनट में कोटेशन पाएं</p>
@@ -44,7 +44,7 @@ export default function Contact() {
           </div>
         </div>
 
-        <form onSubmit={onSubmit} noValidate className="grid gap-4 rounded-[20px] border border-line bg-surface p-6 sm:grid-cols-2 md:p-8">
+        <form onSubmit={onSubmit} noValidate data-reveal style={{ "--d": "120ms" } as React.CSSProperties} className="grid gap-4 rounded-[20px] border border-line bg-surface p-6 sm:grid-cols-2 md:p-8">
           <label className="flex flex-col gap-1.5 text-[14px] text-soft">
             Name
             <input name="name" required autoComplete="name" placeholder="Your name" className="field" />

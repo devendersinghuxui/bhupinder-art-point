@@ -12,7 +12,7 @@ export default function CtaBand({
   return (
     <section className="py-20 md:py-24">
       <div className="container-site">
-        <div className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-accent-line bg-accent-tint p-8 md:flex-row md:items-center md:p-12">
+        <div data-reveal className="flex flex-col items-start justify-between gap-6 rounded-3xl border border-accent-line bg-accent-tint p-8 md:flex-row md:items-center md:p-12">
           <div>
             <h2 className="h2">{title}</h2>
             <p className="mt-2 text-soft">{text}</p>

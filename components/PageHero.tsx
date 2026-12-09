@@ -12,7 +12,7 @@ type Props = {
 export default function PageHero({ eyebrow, title, hindi, intro, crumbs, children }: Props) {
   return (
     <section className="border-b border-line pt-10 pb-14 md:pt-14 md:pb-18">
-      <div className="container-site flex flex-col gap-5">
+      <div className="container-site enter flex flex-col gap-5">
         <nav aria-label="Breadcrumb" className="text-[14px] text-muted">
           <Link href="/" className="hover:text-ink">Home</Link>
           {crumbs?.map((c) => (
